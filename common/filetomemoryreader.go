@@ -21,7 +21,7 @@ func ReadFileToMemory(inputFile string) ([]string, error) {
 	}
 
 	if scanner.Err() != nil {
-		return nil, fmt.Errorf("ReadFileToMemory: %w")
+		return nil, fmt.Errorf("ReadFileToMemory: %w", scanner.Err())
 	}
 	return input, nil
 }
